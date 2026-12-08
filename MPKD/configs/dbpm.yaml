@@ -1,0 +1,28 @@
+seed: 20
+
+n_epochs: 1000
+max_iter: 1000
+early_stop: 0
+
+# lr: 5e-5    # 5e-5 for SEED, 1e-3 for SEED-IV
+lr: 1e-3    
+
+weight_decay: 1e-5
+
+transfer_loss_type: "dann"
+
+saved_model: True
+
+batch_size: 96
+
+
+seed3_path: "/home/amax/4T/4T/zzj/Datasets/SEED/SEED_EEG/ExtractedFeatures"
+seed4_path: "/home/amax/4T/4T/zzj/Datasets/SEED_IV/eeg_feature_smooth"
+
+# DBPM
+pre_epochs: 14
+pl_weight: 0.011
+ckd_pl_weight: 0.0
+ckd_temperature: 1.0
+ckd_t2s_weight: 0.5
+ckd_s2t_weight: 0.5
